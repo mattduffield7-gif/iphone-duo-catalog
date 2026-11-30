@@ -10,27 +10,27 @@
   "rotation": "Daily order of the complete pool; the live service shuffles each fetch",
   "limitations": "Release-labelled Open Matte entries are discovery leads, not independently confirmed whole-film framing. Known variable-ratio titles and explicitly altered framing are excluded. Individual files are not played, downloaded or checked for TorBox availability.",
   "refresh": {
-    "checkedAt": "2026-11-30T00:13:53.247952+00:00",
+    "checkedAt": "2026-11-30T00:17:33.692751+00:00",
     "schedule": "Daily at 18:47 UTC (05:17 Adelaide daylight time; 04:17 standard time)",
     "movieDiscovery": {
       "state": "ok",
-      "lastAttemptAt": "2026-11-29T22:36:41.458170+00:00",
-      "lastSuccessAt": "2026-11-29T22:39:27.767756+00:00"
+      "lastAttemptAt": "2026-11-30T00:14:59.763119+00:00",
+      "lastSuccessAt": "2026-11-30T00:16:23.078121+00:00"
     },
     "movies": {
       "state": "ok",
-      "lastAttemptAt": "2026-11-29T22:36:41.458170+00:00",
-      "lastSuccessAt": "2026-11-29T22:41:18.032801+00:00"
+      "lastAttemptAt": "2026-11-30T00:14:59.763119+00:00",
+      "lastSuccessAt": "2026-11-30T00:17:27.754357+00:00"
     },
     "series": {
       "state": "ok",
-      "lastAttemptAt": "2026-11-29T22:36:41.458170+00:00",
-      "lastSuccessAt": "2026-11-29T22:41:30.838784+00:00"
+      "lastAttemptAt": "2026-11-30T00:14:59.763119+00:00",
+      "lastSuccessAt": "2026-11-30T00:17:33.427994+00:00"
     },
     "seriesDiscovery": {
       "state": "ok",
-      "lastAttemptAt": "2026-11-30T00:13:52.868651+00:00",
-      "lastSuccessAt": "2026-11-30T00:13:53.247911+00:00"
+      "lastAttemptAt": "2026-11-30T00:14:59.763119+00:00",
+      "lastSuccessAt": "2026-11-30T00:17:33.692443+00:00"
     },
     "upcoming": []
   },
