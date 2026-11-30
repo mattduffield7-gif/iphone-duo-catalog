@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "refreshedAt": "2026-11-29T00:05:27.891477+00:00",
+  "updated": "2026-11-30",
+  "refreshedAt": "2026-11-29T22:41:30.764772+00:00",
   "series": [
     {
       "id": "tt1439629",
@@ -1630,6 +1630,45 @@
         "https://www.blu-ray.com/movies/The-Bionic-Woman-The-Complete-Series-Blu-ray/161551/"
       ],
       "description": "Reported standard framing: 1.33:1. Preferred edition: Original 1976–1978 series: Shout Factory 2022 complete-series Blu-ray, or the Turbine 2022 HD edition, in 4:3. Firsthand complete-series disc reviews report all 58 original episodes across three seasons in 1080p at 1.33:1. The older German Rough Trade SD-on-Blu-ray set is 576i, so Blu-ray packaging alone does not identify the HD transfer. Shout has muffled audio on some episodes; the newer Turbine HD set has different compression/audio tradeoffs. Crossover episodes, optical effects and individual files vary. Reunion films and the 2007 reboot are separate and not blanket-approved. Select your usual series stream provider; this catalog does not enforce playback resolution."
+    },
+    {
+      "id": "tt0078579",
+      "type": "series",
+      "name": "Buck Rogers in the 25th Century",
+      "poster": "https://images.metahub.space/poster/small/tt0078579/img",
+      "posterShape": "poster",
+      "releaseInfo": "1979",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "aspectRatio": 1.33,
+      "evidenceSources": [
+        "https://thedigitalbits.com/reviews/item/buck-rogers-25th-century-complete-brd",
+        "https://bluray.highdefdigest.com/87603/buckrogersinthe25thcenturythecompletecollection.html"
+      ],
+      "description": "Reported standard framing: 1.33:1. Preferred edition: Original 1979–1981 television series: Kino Lorber 2020 Complete Collection Blu-ray in 1080p/4:3, both seasons. Complete-set disc reviews distinguish original 1.33:1 television episodes, including the longer TV pilot, from the separate 1.85:1 theatrical pilot in the same box. Episode/file counts differ when feature-length broadcasts are split. Older syndication-master sets can use different edits. This series entry does not substitute the feature-film metadata or approve later adaptations. Select your usual series stream provider; this catalog does not enforce playback resolution."
+    },
+    {
+      "id": "tt0060009",
+      "type": "series",
+      "name": "Mission: Impossible",
+      "poster": "https://images.metahub.space/poster/small/tt0060009/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "aspectRatio": 1.33,
+      "evidenceSources": [
+        "https://www.spook-central.com/tcp/2020/11/26/mission-impossible-original-tv-series-blu-ray-review",
+        "https://www.hometheaterforum.com/community/threads/mission-impossible-the-original-tv-series-blu-ray-review.369824/"
+      ],
+      "description": "Reported standard framing: 1.33:1. Preferred edition: Original 1966–1973 series: CBS/Paramount 2020 complete-series Blu-ray, all seven seasons/171 episodes in 1080p and original 4:3. Firsthand complete-set reviews report 1.33:1 throughout the original seven-season series. One inspection notes shorter runtimes for The Contender Parts 1–2, The Fighter and Pendulum without establishing whether they are edited. Transfer grain, opticals and individual files vary. The 1988 revival and Tom Cruise films are separate and not blanket-approved. Select your usual series stream provider; this catalog does not enforce playback resolution."
     }
   ],
   "limitations": "Reported home framing, not file-level verification. No viewing history, account identifiers or debrid keys are stored."

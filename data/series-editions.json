@@ -1284,6 +1284,41 @@
         "https://www.blu-ray.com/movies/The-Bionic-Woman-The-Complete-Series-Blu-ray/161551/"
       ],
       "note": "Firsthand complete-series disc reviews report all 58 original episodes across three seasons in 1080p at 1.33:1. The older German Rough Trade SD-on-Blu-ray set is 576i, so Blu-ray packaging alone does not identify the HD transfer. Shout has muffled audio on some episodes; the newer Turbine HD set has different compression/audio tradeoffs. Crossover episodes, optical effects and individual files vary. Reunion films and the 2007 reboot are separate and not blanket-approved."
+    },
+    {
+      "id": "tt0078579",
+      "title": "Buck Rogers in the 25th Century",
+      "year": 1979,
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "aspectRatio": 1.33,
+      "preferredEdition": "Original 1979–1981 television series: Kino Lorber 2020 Complete Collection Blu-ray in 1080p/4:3, both seasons",
+      "sources": [
+        "https://thedigitalbits.com/reviews/item/buck-rogers-25th-century-complete-brd",
+        "https://bluray.highdefdigest.com/87603/buckrogersinthe25thcenturythecompletecollection.html"
+      ],
+      "note": "Complete-set disc reviews distinguish original 1.33:1 television episodes, including the longer TV pilot, from the separate 1.85:1 theatrical pilot in the same box. Episode/file counts differ when feature-length broadcasts are split. Older syndication-master sets can use different edits. This series entry does not substitute the feature-film metadata or approve later adaptations."
+    },
+    {
+      "id": "tt0060009",
+      "title": "Mission: Impossible",
+      "year": 1966,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "aspectRatio": 1.33,
+      "preferredEdition": "Original 1966–1973 series: CBS/Paramount 2020 complete-series Blu-ray, all seven seasons/171 episodes in 1080p and original 4:3",
+      "sources": [
+        "https://www.spook-central.com/tcp/2020/11/26/mission-impossible-original-tv-series-blu-ray-review",
+        "https://www.hometheaterforum.com/community/threads/mission-impossible-the-original-tv-series-blu-ray-review.369824/"
+      ],
+      "note": "Firsthand complete-set reviews report 1.33:1 throughout the original seven-season series. One inspection notes shorter runtimes for The Contender Parts 1–2, The Fighter and Pendulum without establishing whether they are edited. Transfer grain, opticals and individual files vary. The 1988 revival and Tom Cruise films are separate and not blanket-approved."
     }
   ],
   "taste": "Prioritize original 4:3 editions across science fiction, fantasy, adventure, mythology, comedy, crime, mystery and drama; do not treat ordinary 1080p/16:9 as a special Duo benefit. Preserve a broad range of existing non-anime choices. Japanese anime is opt-in rather than a recommendation category; Dragon Ball Z is explicitly selected. Western animation is a separate category. Distinguish native HD remasters, upscales, SD originals and cropped widescreen alternatives.",
@@ -1312,9 +1347,18 @@
     {
       "id": "tt7631058",
       "title": "The Lord of the Rings: The Rings of Power",
-      "reason": "A season-two cinematographer production interview explicitly specifies 2.39:1, wider than the catalog range. Fantasy/mythology interest and generic UHD labels do not establish a qualifying whole-series presentation.",
+      "reason": "Production interviews and firsthand released UHD inspections confirm 2.39:1 material across seasons 1–2, beyond this catalog range. Some disc reviews also list 1.78:1 segments; those do not make the whole show a constant tall presentation. Fantasy/mythology interest and generic UHD labels do not qualify it.",
       "sources": [
-        "https://britishcinematographer.co.uk/alex-disenhof-asc-jean-philippe-gossart-afc-laurie-rose-bsc-the-lord-of-the-rings-the-rings-of-power/"
+        "https://britishcinematographer.co.uk/alex-disenhof-asc-jean-philippe-gossart-afc-laurie-rose-bsc-the-lord-of-the-rings-the-rings-of-power/",
+        "https://whysoblu.com/the-rings-of-power-seasons-1-2-4k-uhd-blu-ray-review/"
+      ]
+    },
+    {
+      "id": "tt13016388",
+      "title": "3 Body Problem",
+      "reason": "The season-one cinematographer explicitly says the creators settled on 2.35:1, outside the 1.33–2.00 series range. Sci-fi popularity and later UHD/HD labels do not establish a qualifying whole-series presentation.",
+      "sources": [
+        "https://www.arrirental.com/en/about/overview/news/worlds-and-lenses-collide-on-3-body-problem"
       ]
     }
   ]

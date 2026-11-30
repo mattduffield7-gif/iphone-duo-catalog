@@ -51,6 +51,38 @@ class UpdateTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'approved IMDb ID tt1000001 does not match metadata ID tt1000002'):
                 movies.build(dt.date(2026, 10, 26), policy=policy)
 
+    def test_reviewed_movie_identity_disambiguates_same_title_and_year(self):
+        entry = {'id': 'tt33764258', 'title': 'The Odyssey', 'year': 2026,
+                 'edition': 'Expanded Home', 'aspectRatio': '1.78:1', 'allowStandardHome': True,
+                 'notBefore': '2026-11-17', 'sources': ['https://example.com/review'],
+                 'note': 'Use the reviewed constant-framing home edition.'}
+        policy = {'includeOlderTitles': True, 'movies': [entry]}
+        metas = [dict(id=i, name='The Odyssey', type='movie', releaseInfo='2026')
+                 for i in ['tt41605854', 'tt33764258', 'tt40188305']]
+        hits = {'hits': [{'title': 'The.Odyssey.2026.1080p.BluRay'}]}
+        with patch.object(movies, 'fetch_json', side_effect=lambda u: hits if 'knaben' in u else {'metas': metas}):
+            early, _ = movies.build(dt.date(2026, 11, 16), policy=policy)
+            pool, public = movies.build(dt.date(2026, 11, 30), policy=policy)
+        self.assertEqual(early, [])
+        self.assertEqual([m['id'] for m in pool], [entry['id']])
+        self.assertIn(entry['note'], public['metas'][0]['description'])
+        unreviewed = {'title': 'The Odyssey', 'year': 2026, 'edition': 'Open Matte', 'observed': ''}
+        with patch.object(movies, 'fetch_json', return_value={'metas': metas}):
+            self.assertIsNone(movies.resolve_movie(unreviewed, dt.date(2026, 11, 30)))
+
+    def test_reviewed_movie_pin_does_not_relax_identity_or_framing_metadata_match(self):
+        candidate = {'title': 'The Odyssey', 'year': 2026, 'edition': 'Expanded Home',
+                     'observed': '', 'approval': {'id': 'tt33764258'}}
+        base = {'name': 'The Odyssey', 'releaseInfo': '2026', 'type': 'movie'}
+        wrong_ids = [dict(base, id=i) for i in ['tt41605854', 'tt40188305']]
+        with patch.object(movies, 'fetch_json', return_value={'metas': wrong_ids}):
+            with self.assertRaisesRegex(ValueError, 'approved IMDb ID tt33764258 absent'):
+                movies.resolve_movie(candidate, dt.date(2026, 11, 30))
+        for override in [{'name': 'Different Film'}, {'releaseInfo': '2025'}, {'type': 'series'}]:
+            with self.subTest(override=override), patch.object(movies, 'fetch_json', return_value={
+                    'metas': [dict(base, id='tt33764258', **override)]}):
+                self.assertIsNone(movies.resolve_movie(candidate, dt.date(2026, 11, 30)))
+
     def test_exhausted_metadata_lookup_gets_one_delayed_retry_without_relaxing_matching(self):
         candidate = {'title': 'Some Movie', 'year': 2026}
         today = dt.date(2026, 10, 26)

@@ -80,6 +80,14 @@ def resolve_movie(candidate, today):
         if released and str(released)[:10] > today.isoformat():
             continue
         matches.append(movie)
+    # Reviewed identities can disambiguate different films with the same title
+    # and year, while the title/year/type checks above remain mandatory.
+    approved_id = candidate.get("approval", {}).get("id")
+    if len(matches) > 1 and approved_id:
+        pinned = [movie for movie in matches if movie["id"] == approved_id]
+        if not pinned:
+            raise ValueError(f"{candidate['title']}: approved IMDb ID {approved_id} absent from ambiguous metadata matches")
+        matches = pinned
     if len(matches) != 1:
         return None
     movie = matches[0]
@@ -257,7 +265,8 @@ def build(today, fixture_dir=None, policy=None, previous_pool=(), community_cand
                     movie["reviewStatus"] = "Reviewed title/edition; file unverified"
                     movie["description"] = (f"Reviewed full-film tall/expanded {movie['edition']} presentation ({approval['aspectRatio']}). "
                                             + ("The regular 2D Blu-ray/WEB home presentation qualifies; an IMAX filename tag is not required. " if approval.get("allowStandardHome") else "Choose the matching edition in your stream addon. ")
-                                            + "Individual files have not been played or verified.")
+                                            + "Individual files have not been played or verified."
+                                            + (" " + approval["note"] if approval.get("note") else ""))
                     if movie["id"] in movies:
                         old = movies[movie["id"]]
                         movie["edition"] = ", ".join(sorted(set(old["edition"].split(", ") + movie["edition"].split(", "))))

@@ -204,9 +204,11 @@
       "allowStandardHome": true,
       "notBefore": "2026-11-17",
       "sources": [
-        "https://www.universalpicturesathome.com/press-release/the-odyssey-press-release"
+        "https://www.universalpicturesathome.com/press-release/the-odyssey-press-release",
+        "https://www.avforums.com/reviews/the-odyssey-4k-blu-ray-review.24037/",
+        "https://screen-connections.com/2026/11/19/4k-ultra-hd-review-the-odyssey-2026/"
       ],
-      "evidence": "Universal’s official home-entertainment announcement lists the UHD and Blu-ray feature at 1.78:1 with a November 17, 2026 street date. Enable only after this date and an indexed 2D home release; later conflicting evidence can revoke approval."
+      "evidence": "Universal specifies the November 17, 2026 UHD/Blu-ray home release at 1.78:1. Firsthand November disc reviews confirm a constant 1.78:1 feature, distinct from variable-ratio Nolan films. The existing date and observed matching home-release requirements remain in force; metadata does not certify a playable TorBox file."
     },
     {
       "id": "tt0145487",
@@ -481,6 +483,33 @@
         "https://www.thedigitalbits.com/reviews/item/beetlejuice-2-sb-wb-2024-uhd"
       ],
       "evidence": "Two firsthand Warner UHD reviews confirm the 2024 sequel in a constant 1.85:1 home presentation. Matching regular 2D home releases qualify without an IMAX/Open Matte tag. The 1988 original is not approved by association: its older Blu-ray and UHD have separately documented framing differences. Individual streams and altered files remain unverified."
+    },
+    {
+      "id": "tt0089114",
+      "title": "Explorers",
+      "year": 1985,
+      "edition": "Native Tall",
+      "aspectRatio": "1.85:1",
+      "allowStandardHome": true,
+      "sources": [
+        "https://www.avforums.com/reviews/explorers-1985-4k-blu-ray-review.23666/",
+        "https://highdefdiscnews.com/2021/05/17/explorers-collectors-edition-blu-ray-review/"
+      ],
+      "evidence": "Firsthand Vinegar Syndrome UHD and Shout Blu-ray reviews document the theatrical and home-video cuts at 1.85:1. The 2026 Vinegar Syndrome restoration corrects the squashed geometry reported for the older Shout transfer. This is a sourced native-home framing approval, not a blanket approval of film scans or altered files.",
+      "note": "Prefer the 2026 Vinegar Syndrome UHD/restoration (both theatrical and home-video cuts). A firsthand review reports squashed geometry in the older 2021 Shout transfer; a generic 1080p label does not identify the preferred restoration."
+    },
+    {
+      "id": "tt0120201",
+      "title": "Starship Troopers",
+      "year": 1997,
+      "edition": "Native Tall",
+      "aspectRatio": "1.85:1",
+      "allowStandardHome": true,
+      "sources": [
+        "https://thedigitalbits.com/reviews/item/starship-troopers-uhd-bd",
+        "https://blurayauthority.com/blu-ray/starship-troopers-ultra-hd/"
+      ],
+      "evidence": "Firsthand Sony 20th Anniversary UHD inspections confirm the original 1997 feature at its constant 1.85:1 theatrical/home framing. Matching regular 2D home editions qualify; sequels, remakes, animation and custom reframing are separate."
     }
   ],
   "pendingReview": [
