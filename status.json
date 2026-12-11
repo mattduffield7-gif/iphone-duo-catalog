@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "timezone": "Australia/Adelaide",
-  "poolSize": 422,
+  "poolSize": 423,
   "reviewedCount": 41,
-  "releaseLabelledCount": 381,
-  "rowSize": 422,
+  "releaseLabelledCount": 382,
+  "rowSize": 423,
   "minimumMovieYear": null,
   "source": "Reviewed native tall/expanded presentations and optional Open Matte release metadata, with exact Cinemeta title/year/IMDb matches",
   "rotation": "Daily order of the complete pool; the live service shuffles each fetch",
   "limitations": "Release-labelled Open Matte entries are discovery leads, not independently confirmed whole-film framing. Known variable-ratio titles and explicitly altered framing are excluded. Individual files are not played, downloaded or checked for TorBox availability.",
   "refresh": {
-    "checkedAt": "2026-12-10T07:57:14.523391+00:00",
+    "checkedAt": "2026-12-11T09:27:58.310334+00:00",
     "schedule": "Daily at 18:47 UTC (05:17 Adelaide daylight time; 04:17 standard time)",
     "movieDiscovery": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-10T07:55:35.810702+00:00",
-      "lastSuccessAt": "2026-12-10T07:56:08.993479+00:00"
+      "lastAttemptAt": "2026-12-11T09:26:50.164684+00:00",
+      "lastSuccessAt": "2026-12-11T09:27:05.208390+00:00"
     },
     "movies": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-10T07:55:35.810702+00:00",
-      "lastSuccessAt": "2026-12-10T07:57:08.631929+00:00"
+      "lastAttemptAt": "2026-12-11T09:26:50.164684+00:00",
+      "lastSuccessAt": "2026-12-11T09:27:54.072185+00:00"
     },
     "series": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-10T07:55:35.810702+00:00",
-      "lastSuccessAt": "2026-12-10T07:57:14.258271+00:00"
+      "lastAttemptAt": "2026-12-11T09:26:50.164684+00:00",
+      "lastSuccessAt": "2026-12-11T09:27:58.145497+00:00"
     },
     "seriesDiscovery": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-10T07:55:35.810702+00:00",
-      "lastSuccessAt": "2026-12-10T07:57:14.522965+00:00"
+      "lastAttemptAt": "2026-12-11T09:26:50.164684+00:00",
+      "lastSuccessAt": "2026-12-11T09:27:58.309849+00:00"
     },
     "upcoming": []
   },
   "series": {
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "poolSize": 94
   }
 }
