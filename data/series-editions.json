@@ -1319,6 +1319,39 @@
         "https://www.hometheaterforum.com/community/threads/mission-impossible-the-original-tv-series-blu-ray-review.369824/"
       ],
       "note": "Firsthand complete-set reviews report 1.33:1 throughout the original seven-season series. One inspection notes shorter runtimes for The Contender Parts 1–2, The Fighter and Pendulum without establishing whether they are edited. Transfer grain, opticals and individual files vary. The 1988 revival and Tom Cruise films are separate and not blanket-approved."
+    },
+    {
+      "id": "tt0086791",
+      "title": "Robin of Sherwood",
+      "year": 1984,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "aspectRatio": 1.33,
+      "preferredEdition": "Network Blu-rays: Michael Praed seasons 1–2 and Jason Connery season 3, restored 1080p/original 4:3",
+      "sources": [
+        "https://www.avforums.com/reviews/robin-of-sherwood-blu-ray-review.4376/",
+        "https://archive.networkonair.com/title/1005432-robin-of-sherwood-jason-connery"
+      ],
+      "note": "The first two seasons have firsthand 1.33:1 Blu-ray evidence; Network separately specifies the third-season Jason Connery Blu-ray in the same framing. Original 16mm photography can look soft/grainy even in HD. Select the original 1984–1986 series, not another Robin Hood adaptation; packaging and individual file transfers vary."
+    },
+    {
+      "id": "tt0086661",
+      "title": "The Adventures of Sherlock Holmes",
+      "year": 1984,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "aspectRatio": 1.33,
+      "preferredEdition": "MPI 2014 Sherlock Holmes: The Complete Granada Television Series Blu-ray, Jeremy Brett 1984–1994 adaptations including Return, Case-Book, Memoirs and television films, original 4:3",
+      "sources": [
+        "https://www.dvdtalk.com/reviews/review/65483"
+      ],
+      "note": "The complete-set inspection reports original 1.33:1/1080p across the Brett run, with early noise reduction, possible SD upscaling in The Three Gables, and day-for-night grading errors in The Sign of Four. Stremio currently groups later Brett cycles under this original series identity; episode/special numbering differs between providers. This does not approve cropped widescreen transfers or other Holmes adaptations."
     }
   ],
   "taste": "Prioritize original 4:3 editions across science fiction, fantasy, adventure, mythology, comedy, crime, mystery and drama; do not treat ordinary 1080p/16:9 as a special Duo benefit. Preserve a broad range of existing non-anime choices. Japanese anime is opt-in rather than a recommendation category; Dragon Ball Z is explicitly selected. Western animation is a separate category. Distinguish native HD remasters, upscales, SD originals and cropped widescreen alternatives.",

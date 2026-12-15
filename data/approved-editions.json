@@ -510,6 +510,34 @@
         "https://blurayauthority.com/blu-ray/starship-troopers-ultra-hd/"
       ],
       "evidence": "Firsthand Sony 20th Anniversary UHD inspections confirm the original 1997 feature at its constant 1.85:1 theatrical/home framing. Matching regular 2D home editions qualify; sequels, remakes, animation and custom reframing are separate."
+    },
+    {
+      "id": "tt0212720",
+      "title": "A.I. Artificial Intelligence",
+      "year": 2001,
+      "edition": "Native Tall",
+      "aspectRatio": "1.85:1",
+      "allowStandardHome": true,
+      "sources": [
+        "https://media.fetch.fm/warner-bros-home-entertainment/warner-bros-home-entertainment-ai-artificial-intelligence-4k-uhd/",
+        "https://bluray.highdefdigest.com/3718/artificialintelligence.html"
+      ],
+      "evidence": "Warner home-entertainment specifications identify both the released December 14, 2026 UK UHD and included Blu-ray at 1.85:1; a firsthand 2011 Paramount Blu-ray inspection independently confirms the same native home framing. Matching regular 2D home editions qualify without an IMAX/Open Matte tag. Individual files remain unverified.",
+      "note": "The 2026 UK UHD and earlier Paramount Blu-ray are distinct transfers; the older Blu-ray review reports softness, noise reduction and edge enhancement. A 4K label alone does not identify the preferred transfer."
+    },
+    {
+      "id": "tt0091059",
+      "title": "Flight of the Navigator",
+      "year": 1986,
+      "edition": "Native Tall",
+      "aspectRatio": "1.85:1",
+      "allowStandardHome": true,
+      "sources": [
+        "https://www.theaterbyte.com/flight-of-the-navigator-limited-edition-uk-blu-ray-review/",
+        "https://mail.thedigitalbits.com/reviews/item/flight-of-the-navigator-le-2019-bd"
+      ],
+      "evidence": "Firsthand Second Sight 2019 Blu-ray inspections confirm constant original 1.85:1 framing in a 1080p presentation from a new director-supervised 4K restoration. This is a native tall home edition rather than an IMAX claim; individual stream files remain unverified.",
+      "note": "Preferred edition: Second Sight 2019 restoration supervised by Randal Kleiser, also issued in later standard packaging. A 4K scan used for a 1080p Blu-ray does not mean the file is UHD; earlier transfers differ."
     }
   ],
   "pendingReview": [
