@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "timezone": "Australia/Adelaide",
   "poolSize": 431,
   "reviewedCount": 43,
@@ -10,32 +10,32 @@
   "rotation": "Daily order of the complete pool; the live service shuffles each fetch",
   "limitations": "Release-labelled Open Matte entries are discovery leads, not independently confirmed whole-film framing. Known variable-ratio titles and explicitly altered framing are excluded. Individual files are not played, downloaded or checked for TorBox availability.",
   "refresh": {
-    "checkedAt": "2026-12-16T08:51:36.299505+00:00",
+    "checkedAt": "2026-12-17T00:39:06.732888+00:00",
     "schedule": "Daily at 18:47 UTC (05:17 Adelaide daylight time; 04:17 standard time)",
     "movieDiscovery": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-16T08:50:24.120392+00:00",
-      "lastSuccessAt": "2026-12-16T08:50:40.423493+00:00"
+      "lastAttemptAt": "2026-12-17T00:37:41.869821+00:00",
+      "lastSuccessAt": "2026-12-17T00:37:56.212919+00:00"
     },
     "movies": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-16T08:50:24.120392+00:00",
-      "lastSuccessAt": "2026-12-16T08:51:30.908022+00:00"
+      "lastAttemptAt": "2026-12-17T00:37:41.869821+00:00",
+      "lastSuccessAt": "2026-12-17T00:39:00.193444+00:00"
     },
     "series": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-16T08:50:24.120392+00:00",
-      "lastSuccessAt": "2026-12-16T08:51:36.084490+00:00"
+      "lastAttemptAt": "2026-12-17T00:37:41.869821+00:00",
+      "lastSuccessAt": "2026-12-17T00:39:06.368008+00:00"
     },
     "seriesDiscovery": {
       "state": "ok",
-      "lastAttemptAt": "2026-12-16T08:50:24.120392+00:00",
-      "lastSuccessAt": "2026-12-16T08:51:36.299017+00:00"
+      "lastAttemptAt": "2026-12-17T00:37:41.869821+00:00",
+      "lastSuccessAt": "2026-12-17T00:39:06.732451+00:00"
     },
     "upcoming": []
   },
   "series": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "poolSize": 96
   }
 }
