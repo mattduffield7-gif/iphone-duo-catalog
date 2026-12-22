@@ -1,25 +1,25 @@
 {
-  "checkedAt": "2026-12-22T22:07:42.819462+00:00",
+  "checkedAt": "2026-12-22T23:35:56.087822+00:00",
   "schedule": "Daily at 18:47 UTC (05:17 Adelaide daylight time; 04:17 standard time)",
   "movieDiscovery": {
     "state": "ok",
-    "lastAttemptAt": "2026-12-22T22:06:06.826057+00:00",
-    "lastSuccessAt": "2026-12-22T22:06:22.484449+00:00"
+    "lastAttemptAt": "2026-12-22T23:34:40.571178+00:00",
+    "lastSuccessAt": "2026-12-22T23:34:55.465835+00:00"
   },
   "movies": {
     "state": "ok",
-    "lastAttemptAt": "2026-12-22T22:06:06.826057+00:00",
-    "lastSuccessAt": "2026-12-22T22:07:35.320523+00:00"
+    "lastAttemptAt": "2026-12-22T23:34:40.571178+00:00",
+    "lastSuccessAt": "2026-12-22T23:35:50.649207+00:00"
   },
   "series": {
     "state": "ok",
-    "lastAttemptAt": "2026-12-22T22:06:06.826057+00:00",
-    "lastSuccessAt": "2026-12-22T22:07:42.454167+00:00"
+    "lastAttemptAt": "2026-12-22T23:34:40.571178+00:00",
+    "lastSuccessAt": "2026-12-22T23:35:55.672648+00:00"
   },
   "seriesDiscovery": {
     "state": "ok",
-    "lastAttemptAt": "2026-12-22T22:06:06.826057+00:00",
-    "lastSuccessAt": "2026-12-22T22:07:42.819017+00:00"
+    "lastAttemptAt": "2026-12-22T23:34:40.571178+00:00",
+    "lastSuccessAt": "2026-12-22T23:35:56.087382+00:00"
   },
   "upcoming": []
 }
