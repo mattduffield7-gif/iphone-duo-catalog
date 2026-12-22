@@ -538,6 +538,48 @@
       ],
       "evidence": "Firsthand Second Sight 2019 Blu-ray inspections confirm constant original 1.85:1 framing in a 1080p presentation from a new director-supervised 4K restoration. This is a native tall home edition rather than an IMAX claim; individual stream files remain unverified.",
       "note": "Preferred edition: Second Sight 2019 restoration supervised by Randal Kleiser, also issued in later standard packaging. A 4K scan used for a 1080p Blu-ray does not mean the file is UHD; earlier transfers differ."
+    },
+    {
+      "id": "tt0057197",
+      "title": "Jason and the Argonauts",
+      "year": 1963,
+      "edition": "Native Tall",
+      "aspectRatio": "1.66:1",
+      "allowStandardHome": true,
+      "sources": [
+        "https://bluray.highdefdigest.com/3330/jasonandtheargonauts.html",
+        "https://www.dvdbeaver.com/film6/blu-ray_reviews_79/jason_and_the_argonauts_blu-ray.htm"
+      ],
+      "evidence": "Firsthand Sony 2010 Blu-ray inspection and comparison with the Indicator edition confirm the released feature in 1.66:1/1080p. This is a reviewed tall home presentation, not an IMAX production claim; regular matching 2D home sources qualify and individual files remain unverified.",
+      "note": "Preferred framing: the 1.66:1 Sony/Indicator Blu-ray presentation. Earlier DVD and fullscreen transfers differ. Optical composites and stop-motion elements retain softer detail and heavier grain than some live-action shots. This approval covers the 1963 film, not the later television adaptation."
+    },
+    {
+      "id": "tt0071569",
+      "title": "The Golden Voyage of Sinbad",
+      "year": 1973,
+      "edition": "Native Tall",
+      "aspectRatio": "1.66:1",
+      "allowStandardHome": true,
+      "sources": [
+        "https://www.dvdtalk.com/reviews/62876/golden-voyage-of-sinbad-limited-edition-the/",
+        "https://www.dvdbeaver.com/film5/blu-ray_reviews_71/the_golden_voyage_of_sinbad_blu-ray.htm",
+        "https://moviemansguide.com/main/2013/12/review-goldenvoyageofsinbad-bd/"
+      ],
+      "evidence": "Firsthand Twilight Time and Via Vision Blu-ray inspections confirm the feature at 1.66:1 in 1080p. The edition is selected for its reviewed home framing independently of franchise associations or film-scan labels. Matching regular 2D home sources qualify; individual files remain unverified.",
+      "note": "Select the 1.66:1 home presentation. One firsthand Twilight Time inspection reports a 1.85 back-cover misprint despite the actual 1.66 transfer. Original optical-effects shots can look softer; another Sinbad film or a 35mm label is not automatically covered."
+    },
+    {
+      "id": "tt26443616",
+      "title": "Hoppers",
+      "year": 2026,
+      "edition": "Native Tall",
+      "aspectRatio": "1.85:1",
+      "allowStandardHome": true,
+      "sources": [
+        "https://ultrahd.highdefdigest.com/157441/hoppers4kultrahdbluray.html",
+        "https://screen-connections.com/2026/04/23/hoppers-4k-uhd-steelbook-blu-ray-dvd-digital-details/"
+      ],
+      "evidence": "A firsthand review of the released June 2, 2026 UHD confirms 1.85:1; the reproduced Disney/Pixar home-release specifications independently give 1.85 for digital and physical editions. Native tall framing qualifies without IMAX/Open Matte tags. This is Western animation, separate from the opt-in Japanese-anime policy. Individual stream files remain unverified."
     }
   ],
   "pendingReview": [

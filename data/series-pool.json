@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "refreshedAt": "2026-12-22T01:03:19.376095+00:00",
+  "updated": "2026-12-23",
+  "refreshedAt": "2026-12-22T22:04:15.498228+00:00",
   "series": [
     {
       "id": "tt1439629",
@@ -1706,6 +1706,62 @@
         "https://www.dvdtalk.com/reviews/review/65483"
       ],
       "description": "Reported standard framing: 1.33:1. Preferred edition: MPI 2014 Sherlock Holmes: The Complete Granada Television Series Blu-ray, Jeremy Brett 1984–1994 adaptations including Return, Case-Book, Memoirs and television films, original 4:3. The complete-set inspection reports original 1.33:1/1080p across the Brett run, with early noise reduction, possible SD upscaling in The Three Gables, and day-for-night grading errors in The Sign of Four. Stremio currently groups later Brett cycles under this original series identity; episode/special numbering differs between providers. This does not approve cropped widescreen transfers or other Holmes adaptations. Select your usual series stream provider; this catalog does not enforce playback resolution."
+    },
+    {
+      "id": "tt0106126",
+      "type": "series",
+      "name": "SeaQuest 2032",
+      "poster": "https://images.metahub.space/poster/small/tt0106126/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Adventure"
+      ],
+      "aspectRatio": 1.33,
+      "evidenceSources": [
+        "https://geekvibesnation.com/seaquest-dsv-the-complete-series-blu-ray-review/",
+        "https://noreruns.net/2022/08/08/blu-ray-review-seaquest-dsv-the-complete-series/"
+      ],
+      "description": "Reported standard framing: 1.33:1. Preferred edition: seaQuest DSV / seaQuest 2032: Mill Creek 2022 complete-series Blu-ray, all three original 1993–1996 seasons in 1080p/original 4:3. Complete-set inspections cover both seaQuest DSV seasons and the third-season seaQuest 2032 retool in original 1.33:1. Stremio labels this combined 1993 series SeaQuest 2032. Early CGI, opticals and some pilot inserts remain softer than the live-action HD photography; the ten-disc Mill Creek set has reported compression and dark-scene limitations. Episode counts vary when feature-length broadcasts are split; this entry covers the original three-season run. Select your usual series stream provider; this catalog does not enforce playback resolution."
+    },
+    {
+      "id": "tt0060036",
+      "type": "series",
+      "name": "The Time Tunnel",
+      "poster": "https://images.metahub.space/poster/small/tt0060036/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "genres": [
+        "Sci-Fi",
+        "Adventure",
+        "Action"
+      ],
+      "aspectRatio": 1.33,
+      "evidenceSources": [
+        "https://www.avforums.com/reviews/the-time-tunnel-complete-collection-blu-ray-review.15553/",
+        "https://www.dvdbeaver.com/film5/blu-ray_reviews_72/the_time_tunnel_blu-ray.htm"
+      ],
+      "description": "Reported standard framing: 1.33:1. Preferred edition: Koch Media / Revelation Films 2018 Complete Collection Blu-ray: all 30 original 1966–1967 episodes, restored 1080p/original 4:3. Firsthand complete-set inspections confirm the original 1.33:1 television framing. Noise reduction and softer vintage effects shots limit detail despite the HD restoration. The unaired 2002 reboot pilot and Time Travelers TV movie are extras in the box, not additional approved seasons; this entry covers the original thirty-episode series only. Select your usual series stream provider; this catalog does not enforce playback resolution."
+    },
+    {
+      "id": "tt27497448",
+      "type": "series",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://images.metahub.space/poster/small/tt27497448/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "aspectRatio": 2.0,
+      "evidenceSources": [
+        "https://screen-connections.com/2026/06/16/4k-ultra-hd-review-a-knight-of-the-seven-kingdoms-season-1/"
+      ],
+      "description": "Reported standard framing: 2.0:1. Preferred edition: Warner/HBO 2026 complete-first-season UHD: all six season-one episodes in original 2.00:1. Secondary widescreen fantasy selection: the firsthand home-disc review reports 2.00:1 across all six reviewed season-one episodes. This approval is scoped to season one; later seasons need independent framing review. UHD/1080p labels alone cannot identify an individual transfer, and this does not extend approval to other Westeros shows. Select your usual series stream provider; this catalog does not enforce playback resolution."
     }
   ],
   "limitations": "Reported home framing, not file-level verification. No viewing history, account identifiers or debrid keys are stored."
