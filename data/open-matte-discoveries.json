@@ -4,7 +4,7 @@
   "policy": "Only explicit Open Matte labels qualify. A 35mm/film-scan label alone is not approval. No media fetched.",
   "discoveredDirectories": 1501,
   "inspectedDirectories": 1501,
-  "inspectedThisRun": 200,
+  "inspectedThisRun": 0,
   "pendingInspections": 0,
   "inspectionErrors": 0,
   "directories": {
