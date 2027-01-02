@@ -1,26 +1,25 @@
 {
-  "checkedAt": "2026-12-31T23:56:55.084040+00:00",
+  "checkedAt": "2027-01-02T00:16:04.758609+00:00",
   "schedule": "Daily at 18:47 UTC (05:17 Adelaide daylight time; 04:17 standard time)",
   "movieDiscovery": {
-    "state": "failed",
-    "lastAttemptAt": "2026-12-31T23:55:01.154515+00:00",
-    "lastSuccessAt": "2026-12-31T00:07:18.737802+00:00",
-    "message": "Refresh failed; previous successful metadata retained. See the GitHub Actions run."
+    "state": "ok",
+    "lastAttemptAt": "2027-01-02T00:14:28.228224+00:00",
+    "lastSuccessAt": "2027-01-02T00:15:15.999776+00:00"
   },
   "movies": {
     "state": "ok",
-    "lastAttemptAt": "2026-12-31T23:55:01.154515+00:00",
-    "lastSuccessAt": "2026-12-31T23:56:45.780033+00:00"
+    "lastAttemptAt": "2027-01-02T00:14:28.228224+00:00",
+    "lastSuccessAt": "2027-01-02T00:16:00.670582+00:00"
   },
   "series": {
     "state": "ok",
-    "lastAttemptAt": "2026-12-31T23:55:01.154515+00:00",
-    "lastSuccessAt": "2026-12-31T23:56:54.868998+00:00"
+    "lastAttemptAt": "2027-01-02T00:14:28.228224+00:00",
+    "lastSuccessAt": "2027-01-02T00:16:04.543617+00:00"
   },
   "seriesDiscovery": {
     "state": "ok",
-    "lastAttemptAt": "2026-12-31T23:55:01.154515+00:00",
-    "lastSuccessAt": "2026-12-31T23:56:55.083576+00:00"
+    "lastAttemptAt": "2027-01-02T00:14:28.228224+00:00",
+    "lastSuccessAt": "2027-01-02T00:16:04.758126+00:00"
   },
   "upcoming": []
 }
